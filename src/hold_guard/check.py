@@ -1,2 +1,2 @@
 def active():
-    return False
+    return True
